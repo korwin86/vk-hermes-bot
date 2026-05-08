@@ -67,18 +67,21 @@ API_SERVER_PORT=8642
 
 Откройте **Управление → Сообщения → Настройки для бота** и включите **Разрешать добавлять сообщество в чаты**.
 
-## Установка
+## Быстрый старт
 
 ```bash
-cd vk/
+# 1. Клонируй репозиторий
+git clone https://github.com/korwin86/vk-hermes-bot.git
+cd vk-hermes-bot
+
+# 2. Создай виртуальное окружение и поставь зависимости
 python3 -m venv venv
 ./venv/bin/pip install -r requirements.txt
-```
 
-## Запуск
+# 3. Настрой секреты в ~/.hermes/.env
+#    VK_API_KEY, VK_GROUP_ID, API_SERVER_KEY, API_SERVER_HOST, API_SERVER_PORT
 
-```bash
-cd vk/
+# 4. Запусти
 ./venv/bin/python bot.py
 ```
 
