@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+venv/
+
+# Runtime data
+*.log
+*.json
+
+# Backups
+*.back
+*.runs_backup
